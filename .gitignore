@@ -1,0 +1,31 @@
+# --- Build artifacts ---
+/build/
+/out/
+/CMakeFiles/
+CMakeCache.txt
+Makefile
+compile_commands.json
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+*.a
+*.so
+*.dylib
+*.dll
+*.log
+
+# --- IDE / Editor configs ---
+.vscode/
+.idea/
+*.user
+*.workspace
+
+# --- macOS system files ---
+.DS_Store
+
+# --- Testing / temporary ---
+Testing/
+CTestTestfile.cmake
